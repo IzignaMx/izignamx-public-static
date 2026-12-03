@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-n5LQ9ujS.js";import{i as t}from"./index-BjNARIJB.js";import{t as n}from"./AtlasPage-DDnK-z3X.js";var r=e();function i(){let{article:e}=t.useParams();return(0,r.jsx)(n,{locale:`es`,pageKey:`insights/`+e},e)}export{i as component};
