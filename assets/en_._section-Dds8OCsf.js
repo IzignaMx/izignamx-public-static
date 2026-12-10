@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-n5LQ9ujS.js";import{m as t}from"./index-g9EUh_lV.js";import{t as n}from"./AtlasPage-Dx2pZFf0.js";var r=e();function i(){let{section:e}=t.useParams(),{service:i}=t.useSearch();return(0,r.jsx)(n,{locale:`en`,pageKey:e,service:i},e)}export{i as component};
