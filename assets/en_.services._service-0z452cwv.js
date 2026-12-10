@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-n5LQ9ujS.js";import{o as t}from"./index-Dmqa3uSL.js";import{t as n}from"./InternalPage-B7UIV-Eb.js";var r=e();function i(){let{service:e}=t.useParams();return(0,r.jsx)(n,{locale:`en`,id:e})}export{i as component};
